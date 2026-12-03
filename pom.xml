@@ -200,7 +200,7 @@
 		<cohortModuleVersion>3.7.3</cohortModuleVersion>
 		<dataEntryStatisticsVersion>1.8.0</dataEntryStatisticsVersion>
 		<emrapiVersion>3.4.0</emrapiVersion>
-		<epcare-content.version>1.0.11</epcare-content.version>
+		<epcare-content.version>1.0.13</epcare-content.version>
 		<eventVersion>4.0.0</eventVersion>
 		<fhir2Version>4.1.0</fhir2Version>
 		<htmlwidgetsVersion>2.0.1</htmlwidgetsVersion>
@@ -226,8 +226,8 @@
 		<stockmanagementVersion>3.0.0</stockmanagementVersion>
 		<tasksVersion>2.1.0</tasksVersion>
 		<teleconsultationVersion>2.0.0</teleconsultationVersion>
-		<ugandaemrVersion>5.1.0</ugandaemrVersion>
-		<ugandaemrSyncVersion>3.0.4</ugandaemrSyncVersion>
+		<ugandaemrVersion>5.1.3</ugandaemrVersion>
+		<ugandaemrSyncVersion>3.0.5</ugandaemrSyncVersion>
 		<ugandareportsetlVersion>1.0.0</ugandareportsetlVersion>
 		<webservices.restModuleVersion>3.5.0</webservices.restModuleVersion>
 	</properties>
