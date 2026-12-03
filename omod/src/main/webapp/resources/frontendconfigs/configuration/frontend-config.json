@@ -1357,64 +1357,82 @@
   "@ugandaemr/esm-ugandaemr-app": {
     "menuItems": [
       {
+        "name": "Stock management",
+        "icon": "stock-management",
+        "path": "stock-management",
+        "privileges": ["App: stockmanagement.dashboard"]
+      },
+      {
         "name": "Bed Management",
         "icon": "hospital-bed",
-        "path": "bed-management"
+        "path": "bed-management",
+        "privileges": ["Edit Beds"]
       },
       {
         "name": "Supplies Dispensing",
         "icon": "medication",
-        "path": "supplies-dispensing"
+        "path": "supplies-dispensing",
+        "privileges": ["Get Medication Dispense"]
       },
       {
         "name": "Form Builder",
         "icon": "document-add",
-        "path": "form-builder"
+        "path": "form-builder",
+        "privileges": ["Manage Forms"]
       },
       {
         "name": "System Admin",
         "icon": "settings",
-        "path": "system-admin"
+        "path": "system-admin",
+        "privileges": ["View Administration Functions"]
       },
       {
         "name": "Legacy Admin",
         "icon": "user",
-        "href": "/openmrs/admin/index.htm"
+        "href": "/openmrs/admin/index.htm",
+        "privileges": ["View Administration Functions"]
       },
       {
         "name": "Cohort Builder",
         "icon": "events",
-        "path": "cohort-builder"
+        "path": "cohort-builder",
+        "privileges": ["View Cohorts In Cohort Module"]
       },
       {
         "name": "Form Render",
         "icon": "document-import",
-        "path": "form-render-test"
+        "path": "form-render-test",
+        "privileges": ["Manage Forms"]
       },
       {
         "name": "Dispensing",
         "icon": "medication",
-        "path": "dispensing"
+        "path": "dispensing",
+        "privileges": ["Get Medication Dispense"]
       },
       {
         "name": "Report Builder",
         "icon": "report-data",
-        "path": "report-builder"
+        "path": "report-builder",
+        "privileges": ["Task: reportbuilder.dashboard.view"]
       },
       {
         "name": "Run Reports",
         "icon": "play",
-        "path": "report-builder/run"
+        "path": "report-builder/run",
+        "privileges": ["Task: reportbuilder.report.run"]
       },
       {
         "name": "Billable Services",
         "icon": "receipt",
-        "path": "billable-services"
+        "path": "billable-services",
+        "privileges": ["Manage Billing"]
       },
       {
         "name": "Care Model",
         "icon": "meet",
-        "path": "care-models-admin"
+        "path": "care-models-admin",
+        "privileges": ["Task: caremodels.model.manage"]
       }
     ]
   }
