@@ -265,7 +265,8 @@
   "@openmrs/esm-styleguide": {
     "Brand color #1": " #1a3054",
     "Brand color #2": " #1a3054",
-    "Brand color #3": " #0078a6"
+    "Brand color #3": " #0078a6",
+    "patientPhotoConceptUuid": "18867cd9-19f2-467a-9c43-520f6b1680a1"
   },
   "@openmrs/esm-patient-biometrics-app": {
     "Display conditions": {
@@ -483,7 +484,8 @@
     },
     "causeOfDeath": {
       "conceptUuid": "dca2c3f2-30ab-102d-86b0-7a5022ba4115"
-    }
+    },
+    "patientPhotoConceptUuid": "18867cd9-19f2-467a-9c43-520f6b1680a1"
   },
   "@openmrs/esm-home-app": {
     "extensionSlots": {
@@ -1023,7 +1025,7 @@
       "useMuacColors": true
     },
     "biometrics": {
-      "bmiUnit": "kg / m²",
+      "bmiUnit": "kg / m\u00b2",
       "bmiMinimumAge": 0
     }
   },
