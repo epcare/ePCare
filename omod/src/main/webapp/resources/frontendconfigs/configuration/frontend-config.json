@@ -599,7 +599,7 @@
           "billing-dashboard-link": {
             "Display conditions": {
               "privileges": [
-                "Manage Billing"
+                "View Cashier Bills"
               ]
             }
           }
@@ -1025,7 +1025,7 @@
       "useMuacColors": true
     },
     "biometrics": {
-      "bmiUnit": "kg / m\u00b2",
+      "bmiUnit": "kg / m²",
       "bmiMinimumAge": 0
     }
   },
@@ -1222,14 +1222,21 @@
       }
     }
   },
-  "@openmrs/esm-billing-app": {
-    "serviceTypes": "609afe4f-d539-4dfe-896d-0b9897d0ee4a",
+  "@epcare/esm-billing-app": {
+    "serviceTypes": {
+      "billableService": "609afe4f-d539-4dfe-896d-0b9897d0ee4a"
+    },
     "defaultCurrency": "UGX",
-    "showEditBillButton": true,
     "country": "Uganda",
+    "billingLink": {
+      "privilege": "View Cashier Bills"
+    },
+    "billableServicesManagement": {
+      "privilege": "Manage Billable Services"
+    },
     "Display conditions": {
       "privileges": [
-        "Manage Billing"
+        "View Cashier Bills"
       ]
     }
   },
@@ -1360,79 +1367,105 @@
         "name": "Stock management",
         "icon": "stock-management",
         "path": "stock-management",
-        "privileges": ["App: stockmanagement.dashboard"]
+        "privileges": [
+          "App: stockmanagement.dashboard"
+        ]
       },
       {
         "name": "Bed Management",
         "icon": "hospital-bed",
         "path": "bed-management",
-        "privileges": ["Edit Beds"]
+        "privileges": [
+          "Edit Beds"
+        ]
       },
       {
         "name": "Supplies Dispensing",
         "icon": "medication",
         "path": "supplies-dispensing",
-        "privileges": ["Get Medication Dispense"]
+        "privileges": [
+          "Get Medication Dispense"
+        ]
       },
       {
         "name": "Form Builder",
         "icon": "document-add",
         "path": "form-builder",
-        "privileges": ["Manage Forms"]
+        "privileges": [
+          "Manage Forms"
+        ]
       },
       {
         "name": "System Admin",
         "icon": "settings",
         "path": "system-admin",
-        "privileges": ["View Administration Functions"]
+        "privileges": [
+          "View Administration Functions"
+        ]
       },
       {
         "name": "Legacy Admin",
         "icon": "user",
         "href": "/openmrs/admin/index.htm",
-        "privileges": ["View Administration Functions"]
+        "privileges": [
+          "View Administration Functions"
+        ]
       },
       {
         "name": "Cohort Builder",
         "icon": "events",
         "path": "cohort-builder",
-        "privileges": ["View Cohorts In Cohort Module"]
+        "privileges": [
+          "View Cohorts In Cohort Module"
+        ]
       },
       {
         "name": "Form Render",
         "icon": "document-import",
         "path": "form-render-test",
-        "privileges": ["Manage Forms"]
+        "privileges": [
+          "Manage Forms"
+        ]
       },
       {
         "name": "Dispensing",
         "icon": "medication",
         "path": "dispensing",
-        "privileges": ["Get Medication Dispense"]
+        "privileges": [
+          "Get Medication Dispense"
+        ]
       },
       {
         "name": "Report Builder",
         "icon": "report-data",
         "path": "report-builder",
-        "privileges": ["Task: reportbuilder.dashboard.view"]
+        "privileges": [
+          "Task: reportbuilder.dashboard.view"
+        ]
       },
       {
         "name": "Run Reports",
         "icon": "play",
         "path": "report-builder/run",
-        "privileges": ["Task: reportbuilder.report.run"]
+        "privileges": [
+          "Task: reportbuilder.report.run"
+        ]
       },
       {
         "name": "Billable Services",
         "icon": "receipt",
         "path": "billable-services",
-        "privileges": ["Manage Billing"]
+        "privileges": [
+          "Manage Billable Services"
+        ]
       },
       {
         "name": "Care Model",
         "icon": "meet",
         "path": "care-models-admin",
-        "privileges": ["Task: caremodels.model.manage"]
+        "privileges": [
+          "Task: caremodels.model.manage"
+        ]
       }
     ]
   }

@@ -2,7 +2,7 @@
   "frontendModules": {
     "@openmrs/esm-appointments-app": "next",
     "@openmrs/esm-bed-management-app": "next",
-    "@openmrs/esm-billing-app": "next",
+    "@epcare/esm-billing-app": "next",
     "@openmrs/esm-cohort-builder-app": "next",
     "@openmrs/esm-devtools-app": "next",
     "@openmrs/esm-dispensing-app": "next",
