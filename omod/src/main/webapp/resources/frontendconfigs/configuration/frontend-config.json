@@ -1025,7 +1025,7 @@
       "useMuacColors": true
     },
     "biometrics": {
-      "bmiUnit": "kg / m²",
+      "bmiUnit": "kg / m\u00b2",
       "bmiMinimumAge": 0
     }
   },
@@ -1229,15 +1229,55 @@
     "defaultCurrency": "UGX",
     "country": "Uganda",
     "billingLink": {
-      "privilege": "View Cashier Bills"
+      "privilege": "View Billing Menu"
     },
     "billableServicesManagement": {
-      "privilege": "Manage Billable Services"
+      "privilege": "View Billable Services Admin"
     },
-    "Display conditions": {
-      "privileges": [
-        "View Cashier Bills"
-      ]
+    "billingDashboard": {
+      "privilege": "View Cashier Bills"
+    },
+    "dashboardTabs": {
+      "refundRequests": {
+        "privilege": "View Bill Refunds"
+      },
+      "discountRequests": {
+        "privilege": "View Bill Discounts"
+      }
+    },
+    "invoice": {
+      "manageItems": {
+        "privilege": "Manage Cashier Bills"
+      },
+      "requestDiscount": {
+        "privilege": "Manage Bill Discounts"
+      },
+      "requestRefund": {
+        "privilege": "Request Bill Refunds"
+      },
+      "deleteBill": {
+        "privilege": "Delete Cashier Bills"
+      },
+      "processRefund": {
+        "privilege": "Complete Bill Refunds"
+      }
+    },
+    "waiverPage": {
+      "privilege": "Manage Bill Discounts"
+    },
+    "billableServicesLinks": {
+      "adminLink": {
+        "privilege": "View Billable Services Admin"
+      },
+      "settingsMenu": {
+        "privilege": "View Billable Services Admin"
+      },
+      "reportsLink": {
+        "privilege": "View Billing Reports"
+      },
+      "waiverLink": {
+        "privilege": "Manage Bill Discounts"
+      }
     }
   },
   "@epcare/esm-procedure-orders-app": {
