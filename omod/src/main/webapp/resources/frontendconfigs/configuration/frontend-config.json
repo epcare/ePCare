@@ -1496,7 +1496,7 @@
         "icon": "receipt",
         "path": "billable-services",
         "privileges": [
-          "Manage Billable Services"
+          "View Billing Menu"
         ]
       },
       {
