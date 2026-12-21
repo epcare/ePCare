@@ -561,6 +561,13 @@
               ]
             }
           },
+          "ward-dashboard-link": {
+            "Display conditions": {
+              "privileges": [
+                "Manage Inpatient"
+              ]
+            }
+          },
           "data-visualizer-dashboard-link": {
             "Display conditions": {
               "privileges": [
@@ -1406,7 +1413,7 @@
       {
         "name": "Stock management",
         "icon": "stock-management",
-        "path": "stock-management",
+        "path": "stock-management/configuration",
         "privileges": [
           "App: stockmanagement.dashboard"
         ]
